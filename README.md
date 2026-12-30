@@ -24,7 +24,7 @@ Nearly all of my work lives in private repositories. These are public:
 ### Playable in the browser
 
 - [Roda do Tempo](https://hugoluizmtb.github.io/roda-do-tempo/): a valley that goes through the whole year, rendered in Blender
-- [O Rei Oco](https://hugoluizmtb.github.io/o-rei-oco/): a 3D action game that runs in one HTML file
+- [Mata dos Cantos](https://hugoluizmtb.github.io/nature-walk/): a 3D forest with waterfalls, birds and wildlife you can walk through
 
 ### Stack
 
